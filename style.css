@@ -272,10 +272,16 @@ body {
 }
 
 .grade__secao {
-  color: var(--marca);
-  font-weight: 700;
-  font-size: 0.95rem;
-  transition: background 0.15s ease;
+  padding: 0;
+  overflow: hidden;
+}
+
+.grade__secao img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
 }
 
 .secao-1  { grid-area: secao1; }
@@ -291,8 +297,8 @@ body {
 .secao-11 { grid-area: secao11; }
 .secao-12 { grid-area: secao12; }
 
-.grade__secao:hover {
-  background: var(--marca-claro);
+.grade__secao:hover img {
+  transform: scale(1.05);
 }
 
 /* Menu lateral (links empilhados) */
